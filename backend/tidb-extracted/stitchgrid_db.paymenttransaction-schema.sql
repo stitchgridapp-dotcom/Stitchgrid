@@ -1,0 +1,32 @@
+/*!40014 SET FOREIGN_KEY_CHECKS=0*/;
+/*!40101 SET NAMES binary*/;
+CREATE TABLE `paymenttransaction` (
+  `id` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `purchaseOrderId` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `provider` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `providerRef` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `amount` decimal(12,2) NOT NULL,
+  `currency` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'INR',
+  `status` varchar(191) COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT 'PENDING',
+  `createdAt` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  `paymentMilestoneId` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `razorpayOrderId` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `razorpayPaymentId` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `transferId` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `paymentMethod` varchar(191) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `signatureVerified` tinyint(1) NOT NULL DEFAULT '0',
+  `commissionAmount` decimal(12,2) DEFAULT NULL,
+  `capturedAt` datetime(3) DEFAULT NULL,
+  `settledAt` datetime(3) DEFAULT NULL,
+  `updatedAt` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (`id`) /*T![clustered_index] CLUSTERED */,
+  UNIQUE KEY `PaymentTransaction_providerRef_key` (`providerRef`),
+  KEY `PaymentTransaction_purchaseOrderId_fkey` (`purchaseOrderId`),
+  UNIQUE KEY `PaymentTransaction_razorpayOrderId_key` (`razorpayOrderId`),
+  UNIQUE KEY `PaymentTransaction_razorpayPaymentId_key` (`razorpayPaymentId`),
+  UNIQUE KEY `PaymentTransaction_transferId_key` (`transferId`),
+  KEY `PaymentTransaction_purchaseOrderId_status_idx` (`purchaseOrderId`,`status`),
+  KEY `PaymentTransaction_paymentMilestoneId_idx` (`paymentMilestoneId`),
+  CONSTRAINT `PaymentTransaction_paymentMilestoneId_fkey` FOREIGN KEY (`paymentMilestoneId`) REFERENCES `paymentmilestone` (`id`) ON DELETE SET NULL ON UPDATE CASCADE,
+  CONSTRAINT `PaymentTransaction_purchaseOrderId_fkey` FOREIGN KEY (`purchaseOrderId`) REFERENCES `PurchaseOrder` (`id`) ON DELETE RESTRICT ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

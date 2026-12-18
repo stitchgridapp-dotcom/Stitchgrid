@@ -1,0 +1,263 @@
+{
+  "mode": "offline_only_no_database_connection",
+  "data_files": 42,
+  "converted_tables": 42,
+  "converted_rows": 3275,
+  "failed_files": 0,
+  "converted": [
+    {
+      "source": "stitchgrid_db.auditlog.0000000010000.sql",
+      "table": "auditlog",
+      "rows": 1203,
+      "output": "AuditLog.sql"
+    },
+    {
+      "source": "stitchgrid_db.BusinessMedia.0000000010000.sql",
+      "table": "BusinessMedia",
+      "rows": 47,
+      "output": "BusinessMedia.sql"
+    },
+    {
+      "source": "stitchgrid_db.BuyerProductFavorite.0000000010000.sql",
+      "table": "BuyerProductFavorite",
+      "rows": 3,
+      "output": "BuyerProductFavorite.sql"
+    },
+    {
+      "source": "stitchgrid_db.catalogitem.0000000010000.sql",
+      "table": "catalogitem",
+      "rows": 14,
+      "output": "CatalogItem.sql"
+    },
+    {
+      "source": "stitchgrid_db.CatalogItemImage.0000000010000.sql",
+      "table": "CatalogItemImage",
+      "rows": 51,
+      "output": "CatalogItemImage.sql"
+    },
+    {
+      "source": "stitchgrid_db.CatalogItemOffer.0000000010000.sql",
+      "table": "CatalogItemOffer",
+      "rows": 11,
+      "output": "CatalogItemOffer.sql"
+    },
+    {
+      "source": "stitchgrid_db.CatalogItemPriceTier.0000000010000.sql",
+      "table": "CatalogItemPriceTier",
+      "rows": 36,
+      "output": "CatalogItemPriceTier.sql"
+    },
+    {
+      "source": "stitchgrid_db.conversation.0000000010000.sql",
+      "table": "conversation",
+      "rows": 7,
+      "output": "Conversation.sql"
+    },
+    {
+      "source": "stitchgrid_db.ConversationReadState.0000000010000.sql",
+      "table": "ConversationReadState",
+      "rows": 8,
+      "output": "ConversationReadState.sql"
+    },
+    {
+      "source": "stitchgrid_db.MarketplaceCategory.0000000010000.sql",
+      "table": "MarketplaceCategory",
+      "rows": 44,
+      "output": "MarketplaceCategory.sql"
+    },
+    {
+      "source": "stitchgrid_db.message.0000000010000.sql",
+      "table": "message",
+      "rows": 67,
+      "output": "Message.sql"
+    },
+    {
+      "source": "stitchgrid_db.notification.0000000010000.sql",
+      "table": "notification",
+      "rows": 130,
+      "output": "Notification.sql"
+    },
+    {
+      "source": "stitchgrid_db.orderevent.0000000010000.sql",
+      "table": "orderevent",
+      "rows": 341,
+      "output": "OrderEvent.sql"
+    },
+    {
+      "source": "stitchgrid_db.ordermilestone.0000000010000.sql",
+      "table": "ordermilestone",
+      "rows": 224,
+      "output": "OrderMilestone.sql"
+    },
+    {
+      "source": "stitchgrid_db.organization.0000000010000.sql",
+      "table": "organization",
+      "rows": 16,
+      "output": "Organization.sql"
+    },
+    {
+      "source": "stitchgrid_db.organizationmember.0000000010000.sql",
+      "table": "organizationmember",
+      "rows": 16,
+      "output": "OrganizationMember.sql"
+    },
+    {
+      "source": "stitchgrid_db.paymentmilestone.0000000010000.sql",
+      "table": "paymentmilestone",
+      "rows": 64,
+      "output": "PaymentMilestone.sql"
+    },
+    {
+      "source": "stitchgrid_db.paymentplan.0000000010000.sql",
+      "table": "paymentplan",
+      "rows": 32,
+      "output": "PaymentPlan.sql"
+    },
+    {
+      "source": "stitchgrid_db.paymenttransaction.0000000010000.sql",
+      "table": "paymenttransaction",
+      "rows": 81,
+      "output": "PaymentTransaction.sql"
+    },
+    {
+      "source": "stitchgrid_db.PromotionalBanner.0000000010000.sql",
+      "table": "PromotionalBanner",
+      "rows": 5,
+      "output": "PromotionalBanner.sql"
+    },
+    {
+      "source": "stitchgrid_db.purchaseorder.0000000010000.sql",
+      "table": "purchaseorder",
+      "rows": 32,
+      "output": "PurchaseOrder.sql"
+    },
+    {
+      "source": "stitchgrid_db.purchaseorderitem.0000000010000.sql",
+      "table": "purchaseorderitem",
+      "rows": 32,
+      "output": "PurchaseOrderItem.sql"
+    },
+    {
+      "source": "stitchgrid_db.QualityCheckReport.0000000010000.sql",
+      "table": "QualityCheckReport",
+      "rows": 13,
+      "output": "QualityCheckReport.sql"
+    },
+    {
+      "source": "stitchgrid_db.quotation.0000000010000.sql",
+      "table": "quotation",
+      "rows": 43,
+      "output": "Quotation.sql"
+    },
+    {
+      "source": "stitchgrid_db.quotationitem.0000000010000.sql",
+      "table": "quotationitem",
+      "rows": 43,
+      "output": "QuotationItem.sql"
+    },
+    {
+      "source": "stitchgrid_db.review.0000000010000.sql",
+      "table": "review",
+      "rows": 8,
+      "output": "Review.sql"
+    },
+    {
+      "source": "stitchgrid_db.rfq.0000000010000.sql",
+      "table": "rfq",
+      "rows": 42,
+      "output": "Rfq.sql"
+    },
+    {
+      "source": "stitchgrid_db.rfqinvitation.0000000010000.sql",
+      "table": "rfqinvitation",
+      "rows": 36,
+      "output": "RfqInvitation.sql"
+    },
+    {
+      "source": "stitchgrid_db.rfqitem.0000000010000.sql",
+      "table": "rfqitem",
+      "rows": 42,
+      "output": "RfqItem.sql"
+    },
+    {
+      "source": "stitchgrid_db.RfqSubmissionGroup.0000000010000.sql",
+      "table": "RfqSubmissionGroup",
+      "rows": 13,
+      "output": "RfqSubmissionGroup.sql"
+    },
+    {
+      "source": "stitchgrid_db.sample.0000000010000.sql",
+      "table": "sample",
+      "rows": 33,
+      "output": "Sample.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierBusinessCategory.0000000010000.sql",
+      "table": "SupplierBusinessCategory",
+      "rows": 11,
+      "output": "SupplierBusinessCategory.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierCapability.0000000010000.sql",
+      "table": "SupplierCapability",
+      "rows": 82,
+      "output": "SupplierCapability.sql"
+    },
+    {
+      "source": "stitchgrid_db.suppliercategory.0000000010000.sql",
+      "table": "suppliercategory",
+      "rows": 40,
+      "output": "SupplierCategory.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierCertification.0000000010000.sql",
+      "table": "SupplierCertification",
+      "rows": 1,
+      "output": "SupplierCertification.sql"
+    },
+    {
+      "source": "stitchgrid_db.supplierprofile.0000000010000.sql",
+      "table": "supplierprofile",
+      "rows": 6,
+      "output": "SupplierProfile.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierReel.0000000010000.sql",
+      "table": "SupplierReel",
+      "rows": 4,
+      "output": "SupplierReel.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierReelEvent.0000000010000.sql",
+      "table": "SupplierReelEvent",
+      "rows": 319,
+      "output": "SupplierReelEvent.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierTestimonial.0000000010000.sql",
+      "table": "SupplierTestimonial",
+      "rows": 14,
+      "output": "SupplierTestimonial.sql"
+    },
+    {
+      "source": "stitchgrid_db.SupplierWorkforceResource.0000000010000.sql",
+      "table": "SupplierWorkforceResource",
+      "rows": 40,
+      "output": "SupplierWorkforceResource.sql"
+    },
+    {
+      "source": "stitchgrid_db.TrendyCollection.0000000010000.sql",
+      "table": "TrendyCollection",
+      "rows": 5,
+      "output": "TrendyCollection.sql"
+    },
+    {
+      "source": "stitchgrid_db.user.0000000010000.sql",
+      "table": "user",
+      "rows": 16,
+      "output": "User.sql"
+    }
+  ],
+  "failures": [],
+  "note": "_prisma_migrations intentionally skipped; missing data files are not assumed empty; no DB import performed."
+}

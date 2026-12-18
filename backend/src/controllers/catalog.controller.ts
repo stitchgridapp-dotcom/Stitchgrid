@@ -535,9 +535,9 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
           "hoodies": ["Hoodies", "Hoodie", "Hoddies", "Hoddie"],
           "hoodies & sweatshirts": ["Hoodies & Sweatshirts", "Hoodies", "Hoodie", "Sweatshirts", "Sweatshirt", "Hoddies"],
           "sweatshirts": ["Sweatshirts", "Sweatshirt"],
-          "tops": ["Tops", "Top", "Crop Top", "Crop Tops"],
-          "bottoms": ["Trousers", "Trouser", "Jeans", "Shorts", "Skirts", "Joggers", "Cargo Pants"],
-          "outerwear": ["Jackets", "Jacket", "Blazers", "Blazer", "Coats", "Coat", "Hoodies", "Sweatshirts"],
+          "tops": ["Tops", "Top", "Crop Top", "Crop Tops", "T-Shirt", "T-Shirts", "Shirts", "Blouse", "Blouses"],
+          "bottoms": ["Trousers", "Trouser", "Jeans", "Shorts", "Skirts", "Joggers", "Cargo Pants", "Bottoms", "Bottom", "Pants"],
+          "outerwear": ["Jackets", "Jacket", "Blazers", "Blazer", "Coats", "Coat", "Hoodies", "Sweatshirts", "Outerwear"],
           "kurtis": ["Kurtis", "Kurti"],
           "trousers": ["Trousers", "Trouser", "Pants", "Pant", "Chinos", "Cargo", "Cargo Pant", "Cargo Pants"],
           "shorts": ["Shorts", "Short"],
@@ -546,14 +546,14 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
           "co-ord sets": ["Co-ord Sets", "Co-ord Set", "Coord Set", "Coord Sets"],
           "casual": ["Casual Wear", "Co-ord Sets", "T-Shirts", "Shirts", "Tops", "Dresses"],
           "casual wear": ["Casual Wear", "Co-ord Sets", "T-Shirts", "Polo T-Shirts", "Shirts", "Jeans", "Hoodies"],
-          "workwear": ["Uniforms", "Uniform", "Workwear", "Formal Wear", "Formal Shirts", "Trousers"],
+          "workwear": ["Uniforms", "Uniform", "Workwear", "Formal Wear", "Formal Shirts", "Trousers", "Work Wear", "Industrial Uniform", "Work Uniform", "Coveralls", "Overalls"],
           "office wear": ["Formal Wear", "Shirts", "Blazers", "Trousers", "Kurtis"],
           "party wear": ["Dresses", "Co-ord Sets", "Ethnic Wear", "Blazers"],
           "fusion wear": ["Dresses & Kurtis", "Co-ord Sets", "Ethnic Wear", "Tops"],
           "formal wear": ["Formal Wear", "Blazers", "Blazer", "Suits", "Suit", "Formal Shirts", "Trousers"],
           "winter wear": ["Winter Wear", "Sweaters", "Sweater", "Pullover", "Cardigan", "Sweatshirts", "Hoodies", "Jackets", "Fleece"],
-          "tracksuits": ["Tracksuits", "Tracksuit", "Track Suit"],
-          "joggers": ["Joggers", "Jogger"],
+          "tracksuits": ["Tracksuits", "Tracksuit", "Track Suit", "Track Suits"],
+          "joggers": ["Joggers", "Jogger", "Jogger Pants"],
           "leggings": ["Leggings", "Legging"],
           "jackets": ["Jackets", "Jacket", "Bomber", "Parka"],
           "coats": ["Coats", "Coat", "Overcoat", "Overcoats", "Trench Coat", "Pea Coat"],
@@ -591,19 +591,13 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
           "baby clothing": ["Baby Clothing", "Baby", "Infant", "Onesie", "Romper", "Newborn"],
           "ethnic wear": ["Ethnic Wear", "Ethnic", "Kurta", "Lehenga", "Saree"],
           "suits": ["Suits", "Suit"],
-          "nightwear": ["Nightwear", "Night Wear", "Sleepwear", "Pajama", "Pajamas"],
+          "nightwear": ["Nightwear", "Night Wear", "Sleepwear", "Sleep Wear", "Pajama", "Pajamas", "Pyjamas", "Pyjama"],
           "innerwear": ["Innerwear", "Inner Wear", "Loungewear", "Underwear", "Boxers", "Briefs", "Vest"],
           "innerwear & loungewear": ["Innerwear", "Inner Wear", "Loungewear", "Underwear", "Boxers", "Briefs", "Vest"],
-          "uniforms": ["Uniforms", "Uniform", "Workwear", "Industrial Uniform", "School Uniform", "Scrubs"],
+          "uniforms": ["Uniforms", "Uniform", "Workwear", "Industrial Uniform", "School Uniform", "Scrubs", "Corporate Uniform"],
           "uniforms & workwear": ["Uniforms", "Uniform", "Workwear", "Industrial Uniform", "School Uniform", "Scrubs"],
           "cargo pants": ["Cargo Pants", "Cargo Pant", "Cargo"],
-          "joggers": ["Joggers", "Jogger", "Jogger Pants"],
-          "tracksuits": ["Tracksuits", "Tracksuit", "Track Suit", "Track Suits"],
-          "cardigans": ["Cardigans", "Cardigan"],
-          "coats": ["Coats", "Coat", "Overcoat", "Overcoats", "Trench Coat"],
-          "nightwear": ["Nightwear", "Night Wear", "Sleepwear", "Sleep Wear", "Pajamas", "Pajama", "Pyjamas", "Pyjama"],
           "vests": ["Vests", "Vest", "Sleeveless Undershirt", "Men's Vest"],
-          "workwear": ["Workwear", "Work Wear", "Industrial Uniform", "Work Uniform", "Coveralls", "Overalls"],
           "polo": ["Polo", "Polo Shirts", "Polo T-Shirts"],
           "bags & backpacks": ["Bags & Backpacks", "Backpack", "Bag", "Tote Bag", "Duffle Bag", "Canvas Bag"],
           "caps & hats": ["Caps & Hats", "Cap", "Caps", "Hat", "Hats", "Beanie", "Snapback"],
@@ -624,11 +618,7 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
           "washing": ["Washing", "Garment Wash", "Enzyme Wash", "Stone Wash", "Acid Wash", "Finishing", "Dyeing"],
           "washing & finishing": ["Washing", "Garment Wash", "Enzyme Wash", "Stone Wash", "Acid Wash", "Finishing", "Dyeing"],
           // Sampling: sample-specific product/service categories
-          "tops": ["Tops", "Top", "T-Shirt", "T-Shirts", "Shirts", "Blouse", "Blouses"],
-          "bottoms": ["Bottoms", "Bottom", "Trousers", "Pants", "Jeans", "Shorts", "Skirts"],
-          "outerwear": ["Outerwear", "Jackets", "Jacket", "Coats", "Coat", "Blazers", "Blazer"],
           "knitwear": ["Knitwear", "Knit Wear", "Sweaters", "Sweater", "Cardigans", "Cardigan", "Pullovers", "Pullover"],
-          "uniforms": ["Uniforms", "Uniform", "School Uniform", "Corporate Uniform", "Workwear"],
           "fabric samples": ["Fabric Samples", "Fabric Sample", "Fabric Swatch", "Swatches", "Lab Dip"],
           "trim samples": ["Trim Samples", "Trim Sample", "Trims Sample", "Accessory Sample"],
           "accessories": ["Accessories", "Accessory", "Garment Accessories"],
@@ -681,13 +671,12 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
           "rayon / viscose": ["Rayon / Viscose", "Rayon", "Viscose", "Modal", "Lyocell", "Tencel"],
           "wool": ["Wool", "Merino", "Cashmere"],
           "nylon": ["Nylon", "Polyamide"],
-          "blended fabric": ["Blended Fabric", "Blended", "Blend", "Mixed Fabric", "Poly Cotton", "Cotton Polyester"],
+          "blended fabric": ["Blended Fabric", "Blended Fabrics", "Blended", "Blend", "Mixed Fabric", "Poly Cotton", "Cotton Polyester"],
           "non-woven fabric": ["Non-woven Fabric", "Non-woven", "Nonwoven"],
           "terry": ["Terry", "Terry Cloth", "Terry Knit"],
           "rib": ["Rib", "Rib Knit"],
           "spandex / elastane": ["Spandex / Elastane", "Spandex", "Elastane", "Lycra", "Stretch Fabric"],
           "blended fabrics": ["Blended Fabric", "Blended Fabrics", "Blended", "Blend", "Mixed Fabric", "Poly Cotton", "Cotton Polyester"],
-          "blended fabric": ["Blended Fabric", "Blended Fabrics", "Blended", "Blend", "Mixed Fabric", "Poly Cotton", "Cotton Polyester"],
           "satin": ["Satin", "Satin Fabric", "Silk Satin", "Polyester Satin"],
           "chiffon": ["Chiffon", "Chiffon Fabric"],
           "georgette": ["Georgette", "Georgette Fabric"],
@@ -768,16 +757,15 @@ export async function listMarketplaceProducts(req: Request, res: Response, next:
       where.AND = [...(where.AND || []), { OR: matches }];
     };
 
-    const hasSlugCategoryConstraint = Boolean(
-      catRecord &&
-      (catRecord.filterType === "SUBCATEGORY" || catRecord.filterType === "KEYWORD") &&
-      catRecord.filterValue
-    );
-    if (hasSlugCategoryConstraint) {
+    const filterMode = catRecord?.filterType;
+    if (
+      catRecord?.filterValue &&
+      (filterMode === "SUBCATEGORY" || filterMode === "KEYWORD")
+    ) {
       // A tile may intentionally narrow a broad seeded slug (e.g. Hoodies
       // within "Hoodies & Sweatshirts"). Use its explicit category when given,
       // otherwise fall back to the category record's filter value.
-      appendCategoryConstraint(query.category || catRecord!.filterValue!, catRecord!.filterType);
+      appendCategoryConstraint(query.category || catRecord.filterValue, filterMode);
     } else if (query.category) {
       appendCategoryConstraint(query.category, "SUBCATEGORY");
     }
